@@ -11,6 +11,7 @@ const QZone = () => {
                 <img src={classimg} alt="" />
                 <img src={play} alt="" />
             </div>
+            
         </div>
     );
 };

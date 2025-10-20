@@ -27,7 +27,7 @@ const CategoryNews = () => {
     return (
         <div>
             <h2 className='text-3xl font-semibold text-center text-gray-600'>Total <span>({category.length})</span> News Found</h2>
-            <div className='grid grid-cols-1 gap-4 h-[1200px] overflow-scroll mt-8'>
+            <div className='grid grid-cols-1 gap-4 h-[2000px] overflow-scroll mt-8'>
                 {
                     category.map(news => <NewsCard key={news.id} news={news}></NewsCard>)
                 }
